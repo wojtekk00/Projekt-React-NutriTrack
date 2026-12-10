@@ -1,0 +1,62 @@
+:root {
+  font-family: Arial, sans-serif;
+
+  --primary: #4b8b68;
+  --primary-dark: #356b4e;
+  --background: #f5f7f3;
+  --surface: #ffffff;
+  --text: #26352d;
+  --muted: #78847c;
+  --border: #e5eae5;
+  --hover: #edf3ee;
+  --active: #e2eee5;
+
+  color: var(--text);
+  background-color: var(--background);
+}
+
+:root[data-theme="dark"] {
+  --primary: #70b88c;
+  --primary-dark: #a0d6b3;
+  --background: #18221c;
+  --surface: #26352d;
+  --text: #edf3ee;
+  --muted: #b0beb4;
+  --border: #3b4b40;
+  --hover: #34483a;
+  --active: #3b5945;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
