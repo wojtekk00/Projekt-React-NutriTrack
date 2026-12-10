@@ -59,7 +59,7 @@ Do uruchomienia projektu potrzebne są Node.js i npm.
    git clone https://github.com/wojtekk00/Projekt-React-NutriTrack
 
 2. Przejdź do folderu projektu:
-   cd NutriTrack
+   cd Projekt-React-NutriTrack
 
 3. Zainstaluj zależności:
    npm install
@@ -297,6 +297,26 @@ Dodatkowym wyzwaniem było automatyczne dostosowywanie pozostałych procentów p
 ### Zmiana pobierania produktów
 
 Kod odpowiedzialny za komunikację z Open Food Facts znajduje się w `src/services/foodService.js`. Dzięki temu zmiany dotyczące API można wprowadzać w jednym miejscu.
+
+## Zrzuty ekranu
+
+### Dashboard
+![Dashboard](docs/screenshots/Dashboard.PNG)
+
+### Produkty
+![Produkty](docs/screenshots/Products.PNG)
+
+### Dziennik
+![Dziennik](docs/screenshots/Diary.PNG)
+
+### Profil
+![Profil](docs/screenshots/Profile.PNG)
+
+### Widok mobilny
+![Widok mobilny](docs/screenshots/MobilePreview.PNG)
+
+### Tryb ciemny
+![Tryb ciemny](docs/screenshots/DarkTheme.PNG)
 
 ## Autor
 
