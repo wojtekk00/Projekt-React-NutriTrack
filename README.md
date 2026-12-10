@@ -56,7 +56,7 @@ Aplikacja nie ma własnego backendu ani systemu kont użytkowników.
 Do uruchomienia projektu potrzebne są Node.js i npm.
 
 1. Sklonuj repozytorium:
-   git clone <ADRES_REPOZYTORIUM>
+   git clone https://github.com/wojtekk00/Projekt-React-NutriTrack
 
 2. Przejdź do folderu projektu:
    cd NutriTrack
