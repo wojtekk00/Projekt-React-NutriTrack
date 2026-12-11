@@ -38,18 +38,18 @@ Aplikacja nie ma własnego backendu ani systemu kont użytkowników.
 
 ## Wykorzystane technologie
 
-| Technologia | Zastosowanie |
-| React | Tworzenie interfejsu aplikacji |
-| JavaScript | Logika aplikacji |
-| Vite | Uruchamianie i budowanie projektu |
-| React Router | Przełączanie między podstronami |
-| Context API | Przechowywanie wspólnych danych |
-| useReducer | Obsługa zmian w dzienniku |
-| useState i useEffect | Zarządzanie stanem i efektami |
-| useMemo | Ograniczenie zbędnych obliczeń |
-| Recharts | Tworzenie wykresu |
-| Open Food Facts API | Pobieranie danych produktów |
-| Vitest i React Testing Library | Testowanie aplikacji |
+#| Technologia | Zastosowanie |
+#| React | Tworzenie interfejsu aplikacji |
+#| JavaScript | Logika aplikacji |
+#| Vite | Uruchamianie i budowanie projektu |
+#| React Router | Przełączanie między podstronami |
+#| Context API | Przechowywanie wspólnych danych |
+#| useReducer | Obsługa zmian w dzienniku |
+#| useState i useEffect | Zarządzanie stanem i efektami |
+#| useMemo | Ograniczenie zbędnych obliczeń |
+#| Recharts | Tworzenie wykresu |
+#| Open Food Facts API | Pobieranie danych produktów |
+#| Vitest i React Testing Library | Testowanie aplikacji |
 
 ## Uruchomienie projektu
 
