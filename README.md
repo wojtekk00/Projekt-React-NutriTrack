@@ -69,6 +69,10 @@ Do uruchomienia projektu potrzebne są Node.js i npm.
 
 5. Otwórz adres wyświetlony w terminalu. Domyślnie jest to `http://localhost:5173`.
 
+### Link do opublikowanej aplikacji poprzez Vercel
+
+https://nutritrack-liard-five.vercel.app/diary
+
 ### Dostępne polecenia
 
 npm run dev             # uruchomienie aplikacji
