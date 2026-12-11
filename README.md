@@ -6,6 +6,8 @@ Dane produktów pobierane są z Open Food Facts. Dodane posiłki, cele żywienio
 
 Aplikacja nie ma własnego backendu ani systemu kont użytkowników.
 
+**Demo:** [Otwórz NutriTrack](https://nutritrack-liard-five.vercel.app/)
+
 ## Funkcje
 
 ### Dashboard
@@ -38,51 +40,63 @@ Aplikacja nie ma własnego backendu ani systemu kont użytkowników.
 
 ## Wykorzystane technologie
 
-#| Technologia | Zastosowanie |
-#| React | Tworzenie interfejsu aplikacji |
-#| JavaScript | Logika aplikacji |
-#| Vite | Uruchamianie i budowanie projektu |
-#| React Router | Przełączanie między podstronami |
-#| Context API | Przechowywanie wspólnych danych |
-#| useReducer | Obsługa zmian w dzienniku |
-#| useState i useEffect | Zarządzanie stanem i efektami |
-#| useMemo | Ograniczenie zbędnych obliczeń |
-#| Recharts | Tworzenie wykresu |
-#| Open Food Facts API | Pobieranie danych produktów |
-#| Vitest i React Testing Library | Testowanie aplikacji |
+| Technologia | Zastosowanie |
+|---|---|
+| React | Tworzenie interfejsu aplikacji |
+| JavaScript | Logika aplikacji |
+| Vite | Uruchamianie i budowanie projektu |
+| React Router | Przełączanie między podstronami |
+| Context API | Przechowywanie wspólnych danych |
+| useReducer | Obsługa zmian w dzienniku |
+| useState i useEffect | Zarządzanie stanem i efektami |
+| useMemo | Ograniczenie zbędnych obliczeń |
+| Recharts | Tworzenie wykresu |
+| Open Food Facts API | Pobieranie danych produktów |
+| Vitest i React Testing Library | Testowanie aplikacji |
 
 ## Uruchomienie projektu
 
 Do uruchomienia projektu potrzebne są Node.js i npm.
 
 1. Sklonuj repozytorium:
+
+   ```bash
    git clone https://github.com/wojtekk00/Projekt-React-NutriTrack
+   ```
 
 2. Przejdź do folderu projektu:
+
+   ```bash
    cd Projekt-React-NutriTrack
+   ```
 
 3. Zainstaluj zależności:
+
+   ```bash
    npm install
+   ```
 
 4. Uruchom aplikację:
+
+   ```bash
    npm run dev
+   ```
 
 5. Otwórz adres wyświetlony w terminalu. Domyślnie jest to `http://localhost:5173`.
 
-### Link do opublikowanej aplikacji poprzez Vercel
-
-https://nutritrack-liard-five.vercel.app/diary
-
 ### Dostępne polecenia
 
-npm run dev             # uruchomienie aplikacji
-npm run build           # przygotowanie wersji produkcyjnej
-npm run preview         # podgląd wersji produkcyjnej
-npm run test -- --run   # uruchomienie testów
-npm run lint            # sprawdzenie kodu
+| Polecenie | Działanie |
+|---|---|
+| `npm run dev` | Uruchomienie aplikacji |
+| `npm run build` | Przygotowanie wersji produkcyjnej |
+| `npm run preview` | Podgląd wersji produkcyjnej |
+| `npm run test -- --run` | Uruchomienie testów |
+| `npm run lint` | Sprawdzenie kodu |
 
 ## Struktura projektu
 
+```text
 NutriTrack/
 ├── public/                 # ikony i pliki publiczne
 ├── src/
@@ -123,6 +137,7 @@ NutriTrack/
 ├── package.json
 ├── package-lock.json
 └── vite.config.js
+```
 
 ## Jak działa aplikacja?
 
@@ -143,6 +158,7 @@ Za wspólne dane odpowiadają konteksty znajdujące się w folderze `context`. D
 ## Najważniejsze pliki
 
 | Plik | Do czego służy |
+|---|---|
 | `App.jsx` | Ustawia ścieżki aplikacji i ładuje widoki |
 | `main.jsx` | Uruchamia aplikację i ustawia konteksty |
 | `DiaryContext.jsx` | Przechowuje wpisy dziennika |
@@ -171,7 +187,8 @@ Jeśli API nie udostępnia którejś wartości, aplikacja obsługuje brakujące 
 Do wyszukiwania produktów wykorzystuję API Open Food Facts.
 
 Adres używanego endpointu:
-https://world.openfoodfacts.org/cgi/search.pl
+
+`https://world.openfoodfacts.org/cgi/search.pl`
 
 Aplikacja wysyła żądanie GET z nazwą produktu i pobiera wyniki w formacie JSON.
 
@@ -185,7 +202,7 @@ Wykorzystywane są między innymi:
 
 Wartości odżywcze są pobierane w przeliczeniu na 100 g, a następnie przeliczane na gramaturę wybraną przez użytkownika.
 
-Dokumentacja API: https://openfoodfacts.github.io/openfoodfacts-server/api/
+Dokumentacja API: [Open Food Facts API](https://openfoodfacts.github.io/openfoodfacts-server/api/)
 
 API służy tylko do pobierania danych produktów. Wpisy dziennika i ustawienia nie są do niego wysyłane.
 
@@ -196,6 +213,7 @@ Dane użytkownika są przechowywane w `localStorage` przeglądarki.
 W projekcie wykorzystywane są trzy klucze:
 
 | Klucz | Co przechowuje |
+|---|---|
 | `nutritrack-entries` | Produkty dodane do dziennika |
 | `nutritrack-goals` | Cele kalorii i makroskładników |
 | `nutritrack-theme` | Wybrany motyw |
@@ -214,10 +232,16 @@ Testy sprawdzają między innymi:
 - obsługę lokalnej daty.
 
 Testy można uruchomić poleceniem:
+
+```bash
 npm run test -- --run
+```
 
 Budowanie wersji produkcyjnej:
+
+```bash
 npm run build
+```
 
 ## Podjęte decyzje
 
@@ -305,23 +329,29 @@ Kod odpowiedzialny za komunikację z Open Food Facts znajduje się w `src/servic
 ## Zrzuty ekranu
 
 ### Dashboard
+
 ![Dashboard](docs/screenshots/Dashboard.PNG)
 
 ### Produkty
+
 ![Produkty](docs/screenshots/Products.PNG)
 
 ### Dziennik
+
 ![Dziennik](docs/screenshots/Diary.PNG)
 
 ### Profil
+
 ![Profil](docs/screenshots/Profile.PNG)
 
 ### Widok mobilny
+
 ![Widok mobilny](docs/screenshots/MobilePreview.PNG)
 
 ### Tryb ciemny
+
 ![Tryb ciemny](docs/screenshots/DarkTheme.PNG)
 
 ## Autor
 
-Wojciech Kozielski 5pt
+Wojciech Kozielski, 5pt
